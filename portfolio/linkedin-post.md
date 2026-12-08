@@ -8,7 +8,7 @@ Restaurant Management Software — Concept / Architecture Study.
 
 Give every kitchen ticket a guarded lifecycle. The study explains how to ticket and payment retries preserve one intended order and examines this trade-off: Ticket revisions avoid silently mutating work already acknowledged by the kitchen. Offline service can stage drafts and reconcile with the authoritative ticket store.
 
-[Read the case study](https://github.com/ThisRobiul/shebayan-restaurant-pos-case-study)
+[Read the case study](https://thisrobiul.github.io/shebayantechnology-software-portfolio/studies/shebayan-restaurant-pos-case-study/)
 
 ## বাংলা
 
@@ -16,4 +16,4 @@ Give every kitchen ticket a guarded lifecycle. The study explains how to ticket 
 
 প্রজেক্টের অবস্থা: প্রস্তাবিত আর্কিটেকচার।
 
-[Read the case study](https://github.com/ThisRobiul/shebayan-restaurant-pos-case-study)
+[Read the case study](https://thisrobiul.github.io/shebayantechnology-software-portfolio/studies/shebayan-restaurant-pos-case-study/)
