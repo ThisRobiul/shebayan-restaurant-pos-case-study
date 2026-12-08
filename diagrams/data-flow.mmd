@@ -1,0 +1,5 @@
+flowchart TD
+    S0["Take table order and modifiers"] --> S1
+    S1["Send currently unsent items to a station"] --> S2
+    S2["Move ticket from preparing to ready"] --> S3
+    S3["Settle and reconcile split payment"]

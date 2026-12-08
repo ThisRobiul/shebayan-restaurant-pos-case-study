@@ -1,0 +1,32 @@
+erDiagram
+    RESTAURANT_ORDER ||--o{ ORDER_ITEM : relates_to
+    RESTAURANT_ORDER ||--o{ KITCHEN_TICKET : relates_to
+    RESTAURANT_ORDER ||--o{ TENDER_SPLIT : relates_to
+    RESTAURANT_ORDER {
+        uuid id PK
+        string venue_id
+        string table_id
+        int order_version
+        string status
+    }
+    ORDER_ITEM {
+        uuid id PK
+        string order_id
+        string menu_item_id
+        int quantity
+        string modifiers
+    }
+    KITCHEN_TICKET {
+        uuid id PK
+        string order_id
+        string station_id
+        string send_key
+        string ticket_revision
+    }
+    TENDER_SPLIT {
+        uuid id PK
+        string order_id
+        string payment_key
+        int amount_paisa
+        string tender_kind
+    }

@@ -1,0 +1,8 @@
+stateDiagram-v2
+    [*] --> Draft
+    Draft --> Sent
+    Sent --> Preparing
+    Preparing --> Ready
+    Ready --> Served
+    Sent --> Voided
+    Preparing --> CorrectionRequired

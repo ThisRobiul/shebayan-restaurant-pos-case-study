@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "path": "/v1/kitchen-tickets",
+  "request": {
+    "order": "O-104",
+    "station": "HOT",
+    "client_key": "SEND-104"
+  },
+  "response": {
+    "id": "synthetic-101",
+    "state": "SENT",
+    "version": 1
+  },
+  "example": "synthetic"
+}
